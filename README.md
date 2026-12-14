@@ -1,5 +1,14 @@
 # OpenMail
 
+[![Latest release](https://img.shields.io/github/v/release/michael-berardi/openmail?style=flat-square&label=release)](https://github.com/michael-berardi/openmail/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
+[![Go](https://img.shields.io/badge/single_binary-Go-00ADD8?style=flat-square&logo=go&logoColor=white)](#install)
+[![MCP server](https://img.shields.io/badge/MCP-approval_gated-6d28d9?style=flat-square)](#mail-and-agents)
+
+**Local IMAP mail in SQLite for people and agents — native Mac app, web UI, CLI, and approval-gated MCP.**
+
+[Install](#install) · [Try it](#try-it) · [Mail and agents](#mail-and-agents) · [Privacy](#privacy)
+
 A mail client for people who use both a browser and command-line tools, with scoped MCP access for agents. One Go binary stores IMAP mail in local SQLite and provides search, drafts, SMTP sending and a web app. MIT licensed.
 
 ## Install
@@ -86,6 +95,8 @@ The web app defaults to `127.0.0.1:7777`, requires a token or authenticated cook
 
 IMAP and SMTP only: no Exchange EWS/ActiveSync, POP, calendar, contacts app, S/MIME or PGP.
 
+If OpenMail gave you fast local mail search or safer agent email access, starring the repo helps others find it. Rough edges → [open an issue](https://github.com/michael-berardi/openmail/issues).
+
 ## Updates
 
 OpenMail tells you when a new release is out: the CLI after a command (`openmail update` installs it), the macOS app with an in-app prompt and Settings → Updates. Automatic installation is off until you turn it on. See [Updates](docs/updates.md).
@@ -109,4 +120,6 @@ The service layer is in `internal/core`; SQLite in `internal/store`; the API and
 
 ---
 
-Part of [Pareto Cybernetics](https://paretocybernetics.com/): free, private, open-source tools for working with AI agents.
+**Works well with** [Carl](https://github.com/michael-berardi/carl) (agent bot gateway) · [Retex](https://github.com/michael-berardi/retex) (Markdown vault & MCP) · [Concept](https://github.com/michael-berardi/concept) (Markdown workspace) · [All projects →](https://github.com/michael-berardi)
+
+Part of [Pareto Cybernetics](https://paretocybernetics.com/projects/openmail/): free, private, open-source tools for people and AI agents.
